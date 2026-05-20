@@ -1,2 +1,1 @@
-
-https://public.tableau.com/app/profile/rohan.alam/viz/E-commerceFunnelandConversionDashboard/E-commerceProductAnalyticsDashboardUserBehaviorFunnelConversionAnalysis
+https://public.tableau.com/views/E-commerceFunnelandConversionDashboard/E-commerceProductAnalyticsDashboardUserBehaviorFunnelConversionAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
