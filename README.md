@@ -45,7 +45,7 @@ E-commerce platforms often lose users at different stages of the funnel (view �
 
 ## 📊 Dashboard
 👉 Tableau Public Dashboard:  
-https://public.tableau.com/views/E-commerceFunnelandConversionDashboard/E-commerceProductAnalyticsDashboardUserBehaviorFunnelConversionAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+https://public.tableau.com/views/E-commerceFunnelandConversionDashboard/E-commerceProductAnalyticsDashboardUserBehaviorFunnelConversionAnalysis
 
 ---
 
